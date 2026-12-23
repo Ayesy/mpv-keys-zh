@@ -1,4 +1,4 @@
-# zh-TW.json
+# zh-tw.json
 
 Taiwan Traditional Chinese translation for [uosc](https://github.com/tomasklaen/uosc).
 

@@ -28,7 +28,7 @@
 	"Delete file & Prev": "刪除檔案並播放上一個",
 	"Delete file & Quit": "刪除檔案並結束",
 	"Drives": "硬碟",
-	"Drop files or 網址 to play here": "拖放檔案或 網址 到此播放",
+	"Drop files or URLs to play here": "拖放檔案或網址到此播放",
 	"Edition %s": "版本 %s",
 	"Editions": "版本",
 	"Empty": "空",
@@ -58,8 +58,8 @@
 	"Open file": "開啟檔案",
 	"Open in browser": "用瀏覽器開啟",
 	"Open in mpv": "用 mpv 開啟",
-	"Paste path or url to add.": "貼上路徑或網址 以新增",
-	"Paste path or url to open.": "貼上路徑或網址 以開啟",
+	"Paste path or url to add.": "貼上路徑或網址以新增",
+	"Paste path or url to open.": "貼上路徑或網址以開啟",
 	"Play/Pause": "播放/暫停",
 	"Playlist": "播放清單",
 	"Playlist/Files": "播放清單/檔案列表",
@@ -70,7 +70,7 @@
 	"Reload": "重新載入",
 	"Remaining downloads today: %s": "今日剩餘下載次數：%s",
 	"Remove": "移除",
-	"Resets in: %s": "重設倒數: %s",
+	"Resets in: %s": "重設倒數：%s",
 	"Screenshot": "螢幕截圖",
 	"Search online": "線上搜尋",
 	"See above for clues.": "請參閱上文提示",
@@ -103,5 +103,5 @@
 	"playlist or file": "播放清單或檔案",
 	"type & ctrl+enter to search": "輸入並按 ctrl+enter 搜尋",
 	"type to search": "輸入文字以搜尋內容",
-	"uosc has been installed. Restart mpv for it to take effect.": "已安裝 uosc ，重新開啟 mpv 使其生效"
+	"uosc has been installed. Restart mpv for it to take effect.": "已安裝 uosc，重新開啟 mpv 後生效"
 }

@@ -14,7 +14,7 @@ A bilingual (Traditional Chinese / English) key-binding cheat sheet for [mpv](ht
 - **按鍵名稱也中文化**：`SPACE` → 空白鍵、`WHEEL_UP` → 滾輪↑、`A` → Shift+A、`g-a` → g 然後 a。
 - **自動翻譯有數值的指令**：`seek -60` → 倒轉 1 分鐘、`add sub-delay 0.1` → 字幕延後 0.1 秒，所以你自己改過的快捷鍵也大多能翻到。
 - **uosc 右鍵選單中英對照**（`examples/input.conf`），右鍵改開 uosc 選單。
-- **uosc 介面 zh-TW 翻譯**（`uosc-intl/zh-TW.json`）：以 uosc 內建的 zh-HK 為基礎改為台灣用語並修正混入的簡體字。
+- **uosc 介面 zh-TW 翻譯**（`uosc-intl/zh-tw.json`）：以 uosc 內建的 zh-HK 為基礎改為台灣用語並修正混入的簡體字。
 
 ![播放控制](docs/keys-playback.png)
 
@@ -44,14 +44,14 @@ cd mpv-keys-zh
 | 來源 | 目的地 |
 |---|---|
 | `scripts/keys_zh.lua` | `scripts/keys_zh.lua` |
-| `uosc-intl/zh-TW.json` | `zh-TW.json` |
+| `uosc-intl/zh-tw.json` | `zh-tw.json` |
 | `examples/input.conf` | `input.conf`（或把內容合併進你的） |
 | `examples/mpv.conf` | 參考用，按需求合併 |
 
 然後在 `script-opts/uosc.conf` 設定：
 
 ```ini
-languages=~~/zh-TW.json,zh-hk,en
+languages=~~/zh-tw.json,zh-hk,en
 ```
 
 ## 使用
@@ -91,7 +91,7 @@ Install on Windows with `.\install.ps1`, or copy the files manually as described
 ## 授權 License
 
 - `scripts/keys_zh.lua`、`install.ps1`、`examples/`：[MIT](LICENSE)
-- `uosc-intl/zh-TW.json`：衍生自 uosc 的 `zh-hk.json`，依 uosc 授權為 [LGPL-2.1](LICENSES/LGPL-2.1.txt)，見 [`uosc-intl/NOTICE.md`](uosc-intl/NOTICE.md)
+- `uosc-intl/zh-tw.json`：衍生自 uosc 的 `zh-hk.json`，依 uosc 授權為 [LGPL-2.1](LICENSES/LGPL-2.1.txt)，見 [`uosc-intl/NOTICE.md`](uosc-intl/NOTICE.md)
 
 選出「目前生效快捷鍵」的判斷規則參考了 uosc 的 `find_active_keybindings`（其本身改編自 mpv 的 `stats.lua`），為獨立重寫。
 

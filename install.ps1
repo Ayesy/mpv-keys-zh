@@ -8,7 +8,7 @@
     2. portable_config next to mpv.exe (covers Scoop: ~\scoop\persist\mpv\portable_config)
     3. %APPDATA%\mpv
 
-  - scripts\keys_zh.lua and zh-TW.json are always copied (overwritten).
+  - scripts\keys_zh.lua and zh-tw.json are always copied (overwritten).
   - input.conf / mpv.conf are copied only if you don't have one; otherwise the example is
     saved next to yours as *.keys-zh-example so you can merge by hand.
   - script-opts\uosc.conf: the `languages=` line is set to use zh-TW (backup kept as .bak).
@@ -44,9 +44,9 @@ Write-Host "mpv config dir: $Dir"
 New-Item -ItemType Directory -Force -Path (Join-Path $Dir 'scripts') | Out-Null
 
 Copy-Item (Join-Path $Here 'scripts\keys_zh.lua') (Join-Path $Dir 'scripts\keys_zh.lua') -Force
-Copy-Item (Join-Path $Here 'uosc-intl\zh-TW.json') (Join-Path $Dir 'zh-TW.json') -Force
+Copy-Item (Join-Path $Here 'uosc-intl\zh-tw.json') (Join-Path $Dir 'zh-tw.json') -Force
 Write-Host '  + scripts\keys_zh.lua'
-Write-Host '  + zh-TW.json'
+Write-Host '  + zh-tw.json'
 
 foreach ($name in 'input.conf', 'mpv.conf') {
 	$src = Join-Path $Here "examples\$name"
@@ -63,15 +63,15 @@ foreach ($name in 'input.conf', 'mpv.conf') {
 $uoscConf = Join-Path $Dir 'script-opts\uosc.conf'
 if (Test-Path $uoscConf) {
 	$text = [IO.File]::ReadAllText($uoscConf)
-	$new = [regex]::Replace($text, '(?m)^languages=.*$', 'languages=~~/zh-TW.json,zh-hk,en')
+	$new = [regex]::Replace($text, '(?m)^languages=.*$', 'languages=~~/zh-tw.json,zh-hk,en')
 	if ($new -ne $text) {
 		Copy-Item $uoscConf "$uoscConf.bak" -Force
 		[IO.File]::WriteAllText($uoscConf, $new, (New-Object Text.UTF8Encoding $false))
-		Write-Host '  ~ script-opts\uosc.conf: languages=~~/zh-TW.json,zh-hk,en (backup: uosc.conf.bak)'
+		Write-Host '  ~ script-opts\uosc.conf: languages=~~/zh-tw.json,zh-hk,en (backup: uosc.conf.bak)'
 	}
 } else {
 	Write-Host '  ! uosc.conf not found. Install uosc first: https://github.com/tomasklaen/uosc'
-	Write-Host '    then add to script-opts\uosc.conf:  languages=~~/zh-TW.json,zh-hk,en'
+	Write-Host '    then add to script-opts\uosc.conf:  languages=~~/zh-tw.json,zh-hk,en'
 }
 
 Write-Host 'Done. Restart mpv, then press F1.'
